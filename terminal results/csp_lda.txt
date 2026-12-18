@@ -1,0 +1,14 @@
+CSP+LDA: mean accuracy per subject
+scheme              chronological  shuffled_10fold
+subject artificial                                
+a       False                0.74            0.855
+b       False                0.62            0.690
+c       True                 0.68            0.715
+d       True                 0.88            0.910
+e       True                 0.93            0.950
+f       False                0.88            0.890
+g       False                0.93            0.940
+
+Group mean accuracy
+  real (a,b,f,g)       {'chronological': 0.792, 'shuffled_10fold': 0.844}
+  artificial (c,d,e)   {'chronological': 0.83, 'shuffled_10fold': 0.858}
