@@ -1,0 +1,7 @@
+a: fs=100 Hz, X=(200, 59, 200), 0=left 1=foot, counts=[100 100]
+b: fs=100 Hz, X=(200, 59, 200), 0=left 1=right, counts=[100 100]
+c (artificial): fs=100 Hz, X=(200, 59, 200), 0=left 1=right, counts=[100 100]
+d (artificial): fs=100 Hz, X=(200, 59, 200), 0=left 1=right, counts=[100 100]
+e (artificial): fs=100 Hz, X=(200, 59, 200), 0=left 1=right, counts=[100 100]
+f: fs=100 Hz, X=(200, 59, 200), 0=left 1=foot, counts=[100 100]
+g: fs=100 Hz, X=(200, 59, 200), 0=left 1=right, counts=[100 100]
