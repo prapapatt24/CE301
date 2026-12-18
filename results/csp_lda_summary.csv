@@ -1,0 +1,17 @@
+,,,,accuracy,accuracy,kappa,kappa
+,,,,mean,std,mean,std
+subject,artificial,classes,scheme,,,,
+a,False,left vs foot,chronological,0.74,,0.48,
+a,False,left vs foot,shuffled_10fold,0.855,0.06,0.71,0.12
+b,False,left vs right,chronological,0.62,,0.24,
+b,False,left vs right,shuffled_10fold,0.69,0.105,0.38,0.21
+c,True,left vs right,chronological,0.68,,0.36,
+c,True,left vs right,shuffled_10fold,0.715,0.075,0.43,0.149
+d,True,left vs right,chronological,0.88,,0.76,
+d,True,left vs right,shuffled_10fold,0.91,0.07,0.82,0.14
+e,True,left vs right,chronological,0.93,,0.86,
+e,True,left vs right,shuffled_10fold,0.95,0.047,0.9,0.094
+f,False,left vs foot,chronological,0.88,,0.76,
+f,False,left vs foot,shuffled_10fold,0.89,0.094,0.78,0.187
+g,False,left vs right,chronological,0.93,,0.86,
+g,False,left vs right,shuffled_10fold,0.94,0.039,0.88,0.079
